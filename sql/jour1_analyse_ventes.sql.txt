@@ -1,0 +1,248 @@
+-- ============================================================
+-- JOUR 1 — ANALYSE DES VENTES AVEC SQL
+-- Base : sales.db
+-- Table : sales
+-- Objectif : explorer les données, vérifier leur qualité et produire
+-- une première analyse business.
+-- ============================================================
+
+-- ============================================================
+-- A. COMPRENDRE LA TABLE
+-- ============================================================
+
+-- A1
+-- Question : Quelles sont les 10 premières transactions de la table ?
+SELECT *
+FROM sales
+LIMIT 10;
+
+-- A2
+-- Question : Quelles informations essentielles peut-on voir sur 20 transactions ?
+SELECT transaction_id, date, product_name, region, quantity, revenue
+FROM sales
+LIMIT 20;
+
+-- A3
+-- Question : Combien y a-t-il de transactions au total ?
+SELECT COUNT(*) AS total_transactions
+FROM sales;
+
+-- ============================================================
+-- B. DECOUVRIR LES CATEGORIES
+-- ============================================================
+
+-- B1
+-- Question : Dans quelles régions l’entreprise vend-elle ?
+SELECT DISTINCT region
+FROM sales
+ORDER BY region ASC;
+
+-- B2
+-- Question : Quels produits sont vendus ?
+SELECT DISTINCT product_name
+FROM sales
+ORDER BY product_name ASC;
+
+-- B3
+-- Question : Par quels canaux les ventes sont-elles réalisées ?
+SELECT DISTINCT channel
+FROM sales
+ORDER BY channel ASC;
+
+-- B4
+-- Question : Sur quelle période couvrent les données ?
+SELECT MIN(date) AS date_premiere,
+       MAX(date) AS date_derniere
+FROM sales;
+
+-- ============================================================
+-- C. FILTRER LES DONNEES
+-- ============================================================
+
+-- C1
+-- Question : Quelles ventes ont été réalisées à Antananarivo ?
+SELECT transaction_id, product_name, quantity, region, revenue
+FROM sales
+WHERE region = 'Antananarivo';
+
+-- C2
+-- Question : Quelles transactions concernent au moins 5 unités ?
+SELECT transaction_id, product_name, quantity, region, revenue
+FROM sales
+WHERE quantity >= 5;
+
+-- C3
+-- Question : Quelles transactions génèrent plus de 200000 de revenu ?
+SELECT transaction_id, product_name, quantity, revenue
+FROM sales
+WHERE revenue > 200000;
+
+-- C4
+-- Question : Quelles ventes concernent un Telephone ou un Casque ?
+SELECT transaction_id, product_name, quantity, revenue
+FROM sales
+WHERE product_name IN ('Telephone', 'Casque');
+
+-- C5
+-- Question : Quelles ventes ont eu lieu entre le 1er mars et le 31 mai 2026 ?
+SELECT transaction_id, product_name, date, quantity, region, revenue
+FROM sales
+WHERE date BETWEEN '2026-03-01' AND '2026-05-31';
+
+-- C6
+-- Question : Quelles sont les 15 transactions générant le plus de revenu ?
+SELECT transaction_id, product_name, revenue
+FROM sales
+ORDER BY revenue DESC
+LIMIT 15;
+
+-- C7
+-- Question : Comment évoluent les ventes de Fianarantsoa dans l’ordre chronologique ?
+SELECT transaction_id, product_name, date, quantity, region, revenue
+FROM sales
+WHERE region = 'Fianarantsoa'
+ORDER BY date ASC;
+
+-- C8
+-- Question : Quelles sont les 10 transactions sans remise ayant le revenu le plus faible ?
+SELECT transaction_id, product_name, date, quantity, region, revenue
+FROM sales
+WHERE discount_pct = 0
+ORDER BY revenue ASC
+LIMIT 10;
+
+-- ============================================================
+-- D. PREMIERES ANALYSES
+-- ============================================================
+
+-- D1
+-- Question : Quelle région réalise le plus de transactions ?
+SELECT region, COUNT(*) AS nombre_ventes
+FROM sales
+GROUP BY region
+ORDER BY nombre_ventes DESC;
+
+-- D2
+-- Question : Quel produit est le plus fréquemment vendu ?
+SELECT product_name, COUNT(*) AS nombre_ventes
+FROM sales
+GROUP BY product_name
+ORDER BY nombre_ventes DESC;
+
+-- D3
+-- Question : Quelle région génère le plus de revenu total ?
+SELECT region, SUM(revenue) AS revenu_total
+FROM sales
+GROUP BY region
+ORDER BY revenu_total DESC;
+
+-- D4
+-- Question : Quel produit génère le plus de revenu total ?
+SELECT product_name, SUM(revenue) AS revenu_total
+FROM sales
+GROUP BY product_name
+ORDER BY revenu_total DESC;
+
+-- D5
+-- Question : Comment évolue le revenu total mois après mois ?
+SELECT strftime('%Y-%m', date) AS mois,
+       COUNT(*) AS nombre_transactions,
+       SUM(revenue) AS revenu_total
+FROM sales
+GROUP BY mois
+ORDER BY mois ASC;
+
+-- ============================================================
+-- E. QUALITE DES DONNEES
+-- ============================================================
+
+-- E1
+-- Question : Existe-t-il des transactions avec des informations essentielles manquantes ?
+SELECT transaction_id, product_name, date, quantity, unit_price, revenue
+FROM sales
+WHERE transaction_id IS NULL
+   OR product_name IS NULL
+   OR date IS NULL
+   OR quantity IS NULL
+   OR unit_price IS NULL
+   OR revenue IS NULL;
+
+-- E2
+-- Question : Quelles sont les quantités minimale et maximale vendues ?
+SELECT MIN(quantity) AS quantite_minimale,
+       MAX(quantity) AS quantite_maximale
+FROM sales;
+
+-- E3
+-- Question : Quels sont les revenus minimal et maximal ?
+SELECT MIN(revenue) AS revenu_minimal,
+       MAX(revenue) AS revenu_maximal
+FROM sales;
+
+-- E4
+-- Question : Quels niveaux de remise sont utilisés ?
+SELECT DISTINCT discount_pct
+FROM sales
+ORDER BY discount_pct ASC;
+
+-- E5
+-- Question : Existe-t-il des transactions avec une quantité ou un revenu négatif ?
+SELECT transaction_id, quantity, revenue
+FROM sales
+WHERE quantity < 0
+   OR revenue < 0;
+
+-- ============================================================
+-- F. RAISONNEMENT ANALYTIQUE
+-- ============================================================
+
+-- F1
+-- Question : Quelle région génère le plus de revenu total ?
+SELECT region, SUM(revenue) AS revenu_total
+FROM sales
+GROUP BY region
+ORDER BY revenu_total DESC
+LIMIT 1;
+
+-- F2
+-- Question : Quelle région réalise le plus de transactions ?
+SELECT region, COUNT(*) AS nombre_transactions
+FROM sales
+GROUP BY region
+ORDER BY nombre_transactions DESC
+LIMIT 1;
+
+-- F3
+-- Question : Quel produit génère le plus de revenu total ?
+SELECT product_name, SUM(revenue) AS revenu_total
+FROM sales
+GROUP BY product_name
+ORDER BY revenu_total DESC
+LIMIT 1;
+
+-- F4
+-- Question : Quel produit est le plus vendu en quantité ?
+SELECT product_name, SUM(quantity) AS quantite_totale
+FROM sales
+GROUP BY product_name
+ORDER BY quantite_totale DESC
+LIMIT 1;
+
+-- F5
+-- Question : Quelle région a le meilleur revenu moyen par transaction ?
+SELECT region,
+       COUNT(*) AS nombre_transactions,
+       SUM(revenue) AS revenu_total,
+       ROUND(SUM(revenue) / COUNT(*), 2) AS revenu_moyen_par_transaction
+FROM sales
+GROUP BY region
+ORDER BY revenu_moyen_par_transaction DESC;
+
+-- F6
+-- Question : Quelle région ou quel produit examiner en priorité ?
+-- Réponse business :
+-- Toamasina génère le revenu total le plus élevé, tandis que Fianarantsoa
+-- affiche le meilleur revenu moyen par transaction. Antananarivo enregistre
+-- le plus grand nombre de transactions, mais son revenu moyen par transaction
+-- est le plus faible. Le Telephone est le produit générant le plus de revenu,
+-- alors que le Powerbank est le plus fréquemment vendu.

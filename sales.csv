@@ -1,0 +1,301 @@
+transaction_id,date,product_id,product_name,region,channel,quantity,unit_price,discount_pct,revenue
+T0001,2026-02-27,P1,Telephone,Toamasina,MVola,4,180000,0,720000.0
+T0002,2026-02-22,P5,Montre connectee,Antananarivo,Revendeur,7,120000,0,840000.0
+T0003,2026-01-16,P1,Telephone,Fianarantsoa,MVola,1,180000,10,162000.0
+T0004,2026-04-12,P5,Montre connectee,Mahajanga,MVola,8,120000,10,864000.0
+T0005,2026-05-23,P1,Telephone,Fianarantsoa,Revendeur,7,180000,0,1260000.0
+T0006,2026-05-23,P2,Casque,Fianarantsoa,Boutique,2,45000,0,90000.0
+T0007,2026-07-14,P1,Telephone,Toamasina,Boutique,5,180000,0,900000.0
+T0008,2026-08-24,P5,Montre connectee,Antananarivo,Boutique,2,120000,10,216000.0
+T0009,2026-05-31,P5,Montre connectee,Toamasina,Revendeur,4,120000,0,480000.0
+T0010,2026-01-24,P2,Casque,Toamasina,MVola,4,45000,0,180000.0
+T0011,2026-07-14,P3,Powerbank,Mahajanga,Revendeur,6,30000,0,180000.0
+T0012,2026-07-09,P3,Powerbank,Fianarantsoa,Revendeur,5,30000,0,150000.0
+T0013,2026-03-29,P5,Montre connectee,Fianarantsoa,MVola,8,120000,5,912000.0
+T0014,2026-05-19,P5,Montre connectee,Fianarantsoa,Revendeur,6,120000,0,720000.0
+T0015,2026-04-28,P1,Telephone,Toamasina,Boutique,5,180000,0,900000.0
+T0016,2026-04-19,P5,Montre connectee,Toamasina,MVola,8,120000,5,912000.0
+T0017,2026-08-23,P2,Casque,Toamasina,MVola,4,45000,10,162000.0
+T0018,2026-10-03,P3,Powerbank,Toliara,Boutique,7,30000,0,210000.0
+T0019,2026-04-23,P2,Casque,Toliara,Boutique,2,45000,0,90000.0
+T0020,2026-02-26,P2,Casque,Fianarantsoa,Revendeur,7,45000,10,283500.0
+T0021,2026-02-02,P4,Chargeur,Mahajanga,Revendeur,8,20000,10,144000.0
+T0022,2026-05-09,P5,Montre connectee,Antananarivo,Revendeur,2,120000,10,216000.0
+T0023,2026-05-17,P3,Powerbank,Antananarivo,Boutique,7,30000,0,210000.0
+T0024,2026-08-21,P1,Telephone,Toamasina,Revendeur,3,180000,10,486000.0
+T0025,2026-02-24,P3,Powerbank,Toliara,Revendeur,4,30000,0,120000.0
+T0026,2026-07-11,P2,Casque,Toliara,Revendeur,1,45000,10,40500.0
+T0027,2026-06-15,P4,Chargeur,Antananarivo,MVola,6,20000,0,120000.0
+T0028,2026-05-03,P1,Telephone,Fianarantsoa,Revendeur,2,180000,0,360000.0
+T0029,2026-09-06,P1,Telephone,Toliara,MVola,3,180000,5,513000.0
+T0030,2026-10-09,P2,Casque,Toamasina,Revendeur,7,45000,0,315000.0
+T0031,2026-10-04,P2,Casque,Toamasina,Boutique,6,45000,5,256500.0
+T0032,2026-09-22,P4,Chargeur,Antananarivo,MVola,4,20000,0,80000.0
+T0033,2026-06-23,P1,Telephone,Toliara,Revendeur,4,180000,10,648000.0
+T0034,2026-04-23,P1,Telephone,Antananarivo,Revendeur,1,180000,0,180000.0
+T0035,2026-02-04,P1,Telephone,Toamasina,MVola,4,180000,0,720000.0
+T0036,2026-09-06,P2,Casque,Toliara,MVola,8,45000,0,360000.0
+T0037,2026-08-31,P4,Chargeur,Fianarantsoa,MVola,2,20000,5,38000.0
+T0038,2026-07-01,P4,Chargeur,Mahajanga,Boutique,1,20000,0,20000.0
+T0039,2026-02-01,P4,Chargeur,Toamasina,MVola,4,20000,0,80000.0
+T0040,2026-04-08,P5,Montre connectee,Mahajanga,MVola,7,120000,0,840000.0
+T0041,2026-05-23,P4,Chargeur,Fianarantsoa,MVola,8,20000,10,144000.0
+T0042,2026-02-20,P1,Telephone,Toliara,MVola,2,180000,0,360000.0
+T0043,2026-03-27,P4,Chargeur,Mahajanga,Boutique,4,20000,5,76000.0
+T0044,2026-01-31,P2,Casque,Mahajanga,MVola,7,45000,0,315000.0
+T0045,2026-08-21,P3,Powerbank,Mahajanga,Revendeur,8,30000,0,240000.0
+T0046,2026-04-08,P3,Powerbank,Fianarantsoa,MVola,1,30000,0,30000.0
+T0047,2026-01-30,P1,Telephone,Toliara,Boutique,3,180000,0,540000.0
+T0048,2026-09-18,P1,Telephone,Fianarantsoa,MVola,2,180000,0,360000.0
+T0049,2026-07-26,P1,Telephone,Toliara,MVola,1,180000,10,162000.0
+T0050,2026-02-11,P4,Chargeur,Toliara,Revendeur,6,20000,0,120000.0
+T0051,2026-04-15,P3,Powerbank,Fianarantsoa,Boutique,7,30000,0,210000.0
+T0052,2026-06-03,P4,Chargeur,Toamasina,MVola,1,20000,5,19000.0
+T0053,2026-10-16,P1,Telephone,Antananarivo,Revendeur,4,180000,10,648000.0
+T0054,2026-05-16,P2,Casque,Toamasina,MVola,4,45000,0,180000.0
+T0055,2026-05-26,P2,Casque,Mahajanga,Revendeur,5,45000,10,202500.0
+T0056,2026-09-28,P1,Telephone,Toliara,Boutique,2,180000,0,360000.0
+T0057,2026-05-16,P1,Telephone,Antananarivo,Revendeur,3,180000,0,540000.0
+T0058,2026-05-25,P5,Montre connectee,Fianarantsoa,Revendeur,6,120000,0,720000.0
+T0059,2026-05-16,P5,Montre connectee,Mahajanga,Boutique,1,120000,0,120000.0
+T0060,2026-08-05,P3,Powerbank,Antananarivo,MVola,6,30000,0,180000.0
+T0061,2026-05-15,P2,Casque,Mahajanga,Revendeur,7,45000,10,283500.0
+T0062,2026-01-05,P1,Telephone,Antananarivo,Revendeur,3,180000,10,486000.0
+T0063,2026-01-19,P3,Powerbank,Toliara,Revendeur,3,30000,5,85500.0
+T0064,2026-03-07,P1,Telephone,Toamasina,Boutique,1,180000,0,180000.0
+T0065,2026-04-18,P2,Casque,Antananarivo,Boutique,7,45000,10,283500.0
+T0066,2026-03-21,P2,Casque,Fianarantsoa,MVola,7,45000,0,315000.0
+T0067,2026-04-02,P3,Powerbank,Mahajanga,Revendeur,4,30000,0,120000.0
+T0068,2026-03-23,P1,Telephone,Mahajanga,MVola,8,180000,0,1440000.0
+T0069,2026-04-13,P4,Chargeur,Toamasina,Boutique,4,20000,0,80000.0
+T0070,2026-01-13,P2,Casque,Mahajanga,Boutique,5,45000,0,225000.0
+T0071,2026-05-23,P3,Powerbank,Toliara,Boutique,6,30000,0,180000.0
+T0072,2026-03-01,P3,Powerbank,Fianarantsoa,Revendeur,5,30000,0,150000.0
+T0073,2026-02-25,P5,Montre connectee,Mahajanga,Boutique,6,120000,5,684000.0
+T0074,2026-09-19,P1,Telephone,Mahajanga,Revendeur,4,180000,0,720000.0
+T0075,2026-01-23,P4,Chargeur,Antananarivo,Revendeur,4,20000,0,80000.0
+T0076,2026-08-09,P1,Telephone,Toamasina,Revendeur,6,180000,0,1080000.0
+T0077,2026-06-03,P5,Montre connectee,Toamasina,Revendeur,7,120000,0,840000.0
+T0078,2026-07-26,P3,Powerbank,Toliara,MVola,4,30000,5,114000.0
+T0079,2026-07-14,P2,Casque,Toliara,Revendeur,5,45000,5,213750.0
+T0080,2026-10-08,P1,Telephone,Toamasina,Boutique,4,180000,5,684000.0
+T0081,2026-10-24,P5,Montre connectee,Toamasina,Boutique,8,120000,5,912000.0
+T0082,2026-04-20,P5,Montre connectee,Mahajanga,Revendeur,3,120000,0,360000.0
+T0083,2026-05-26,P5,Montre connectee,Toliara,Boutique,2,120000,0,240000.0
+T0084,2026-06-08,P2,Casque,Fianarantsoa,MVola,1,45000,0,45000.0
+T0085,2026-05-06,P4,Chargeur,Toliara,MVola,8,20000,5,152000.0
+T0086,2026-10-22,P2,Casque,Mahajanga,Boutique,7,45000,0,315000.0
+T0087,2026-03-17,P1,Telephone,Antananarivo,Boutique,4,180000,0,720000.0
+T0088,2026-09-23,P4,Chargeur,Antananarivo,Revendeur,4,20000,0,80000.0
+T0089,2026-08-22,P2,Casque,Mahajanga,Revendeur,6,45000,5,256500.0
+T0090,2026-09-16,P4,Chargeur,Toliara,Boutique,3,20000,5,57000.0
+T0091,2026-08-19,P3,Powerbank,Fianarantsoa,Revendeur,5,30000,10,135000.0
+T0092,2026-09-06,P2,Casque,Toamasina,Boutique,2,45000,0,90000.0
+T0093,2026-05-01,P3,Powerbank,Toamasina,Boutique,2,30000,0,60000.0
+T0094,2026-03-19,P2,Casque,Mahajanga,Revendeur,3,45000,0,135000.0
+T0095,2026-02-02,P4,Chargeur,Mahajanga,Boutique,8,20000,5,152000.0
+T0096,2026-02-01,P2,Casque,Mahajanga,Boutique,1,45000,10,40500.0
+T0097,2026-07-14,P4,Chargeur,Antananarivo,Boutique,5,20000,5,95000.0
+T0098,2026-08-03,P5,Montre connectee,Toliara,Revendeur,4,120000,5,456000.0
+T0099,2026-04-23,P3,Powerbank,Mahajanga,Boutique,1,30000,5,28500.0
+T0100,2026-06-22,P4,Chargeur,Fianarantsoa,Boutique,3,20000,10,54000.0
+T0101,2026-10-01,P1,Telephone,Mahajanga,Revendeur,1,180000,0,180000.0
+T0102,2026-08-08,P2,Casque,Mahajanga,MVola,1,45000,0,45000.0
+T0103,2026-07-14,P3,Powerbank,Fianarantsoa,Boutique,6,30000,0,180000.0
+T0104,2026-07-14,P3,Powerbank,Mahajanga,Boutique,2,30000,5,57000.0
+T0105,2026-01-10,P5,Montre connectee,Antananarivo,Boutique,4,120000,0,480000.0
+T0106,2026-01-21,P1,Telephone,Fianarantsoa,MVola,1,180000,10,162000.0
+T0107,2026-03-20,P2,Casque,Fianarantsoa,Boutique,2,45000,10,81000.0
+T0108,2026-04-22,P4,Chargeur,Toamasina,Boutique,3,20000,10,54000.0
+T0109,2026-02-28,P2,Casque,Toamasina,MVola,1,45000,0,45000.0
+T0110,2026-10-22,P4,Chargeur,Mahajanga,Revendeur,4,20000,0,80000.0
+T0111,2026-05-05,P1,Telephone,Toamasina,Revendeur,2,180000,10,324000.0
+T0112,2026-01-22,P3,Powerbank,Toliara,Boutique,6,30000,0,180000.0
+T0113,2026-09-17,P3,Powerbank,Antananarivo,Boutique,8,30000,0,240000.0
+T0114,2026-08-10,P3,Powerbank,Mahajanga,Revendeur,3,30000,5,85500.0
+T0115,2026-04-01,P5,Montre connectee,Toamasina,Revendeur,8,120000,5,912000.0
+T0116,2026-08-12,P5,Montre connectee,Toamasina,Boutique,4,120000,0,480000.0
+T0117,2026-05-23,P4,Chargeur,Fianarantsoa,Boutique,7,20000,0,140000.0
+T0118,2026-01-15,P4,Chargeur,Toamasina,MVola,8,20000,0,160000.0
+T0119,2026-07-01,P3,Powerbank,Toamasina,Boutique,5,30000,10,135000.0
+T0120,2026-01-06,P5,Montre connectee,Fianarantsoa,MVola,4,120000,5,456000.0
+T0121,2026-09-08,P5,Montre connectee,Fianarantsoa,Revendeur,8,120000,5,912000.0
+T0122,2026-08-18,P1,Telephone,Antananarivo,Boutique,4,180000,5,684000.0
+T0123,2026-05-05,P3,Powerbank,Toliara,Boutique,8,30000,10,216000.0
+T0124,2026-09-29,P3,Powerbank,Mahajanga,Revendeur,6,30000,0,180000.0
+T0125,2026-08-21,P3,Powerbank,Toamasina,Boutique,4,30000,0,120000.0
+T0126,2026-04-09,P3,Powerbank,Antananarivo,Revendeur,3,30000,0,90000.0
+T0127,2026-04-21,P4,Chargeur,Toamasina,Revendeur,5,20000,0,100000.0
+T0128,2026-04-10,P3,Powerbank,Fianarantsoa,Boutique,3,30000,0,90000.0
+T0129,2026-01-08,P5,Montre connectee,Fianarantsoa,Boutique,1,120000,0,120000.0
+T0130,2026-10-11,P3,Powerbank,Fianarantsoa,Revendeur,8,30000,0,240000.0
+T0131,2026-01-07,P5,Montre connectee,Toamasina,Boutique,8,120000,5,912000.0
+T0132,2026-06-24,P2,Casque,Antananarivo,Boutique,8,45000,0,360000.0
+T0133,2026-02-03,P4,Chargeur,Mahajanga,MVola,1,20000,0,20000.0
+T0134,2026-03-18,P5,Montre connectee,Toamasina,MVola,4,120000,0,480000.0
+T0135,2026-10-13,P4,Chargeur,Toliara,Revendeur,4,20000,10,72000.0
+T0136,2026-07-14,P4,Chargeur,Mahajanga,Boutique,7,20000,0,140000.0
+T0137,2026-10-19,P5,Montre connectee,Antananarivo,Revendeur,2,120000,0,240000.0
+T0138,2026-04-19,P3,Powerbank,Antananarivo,MVola,4,30000,0,120000.0
+T0139,2026-10-10,P1,Telephone,Fianarantsoa,MVola,7,180000,5,1197000.0
+T0140,2026-08-29,P3,Powerbank,Antananarivo,MVola,5,30000,0,150000.0
+T0141,2026-08-21,P1,Telephone,Fianarantsoa,Boutique,4,180000,5,684000.0
+T0142,2026-02-28,P5,Montre connectee,Fianarantsoa,Revendeur,3,120000,0,360000.0
+T0143,2026-03-14,P1,Telephone,Antananarivo,MVola,5,180000,10,810000.0
+T0144,2026-10-19,P3,Powerbank,Mahajanga,MVola,8,30000,0,240000.0
+T0145,2026-07-26,P3,Powerbank,Toliara,Revendeur,8,30000,5,228000.0
+T0146,2026-02-11,P5,Montre connectee,Antananarivo,Boutique,6,120000,10,648000.0
+T0147,2026-05-09,P1,Telephone,Antananarivo,MVola,1,180000,0,180000.0
+T0148,2026-10-23,P1,Telephone,Fianarantsoa,Boutique,8,180000,0,1440000.0
+T0149,2026-04-03,P5,Montre connectee,Mahajanga,Revendeur,8,120000,0,960000.0
+T0150,2026-08-29,P3,Powerbank,Mahajanga,Boutique,6,30000,0,180000.0
+T0151,2026-03-24,P3,Powerbank,Mahajanga,Revendeur,8,30000,0,240000.0
+T0152,2026-07-25,P5,Montre connectee,Antananarivo,Boutique,2,120000,0,240000.0
+T0153,2026-05-10,P3,Powerbank,Antananarivo,Boutique,1,30000,10,27000.0
+T0154,2026-08-25,P4,Chargeur,Antananarivo,MVola,6,20000,10,108000.0
+T0155,2026-09-13,P4,Chargeur,Antananarivo,MVola,5,20000,10,90000.0
+T0156,2026-03-09,P3,Powerbank,Mahajanga,Revendeur,8,30000,0,240000.0
+T0157,2026-01-15,P5,Montre connectee,Fianarantsoa,Revendeur,3,120000,0,360000.0
+T0158,2026-10-10,P1,Telephone,Toliara,Boutique,2,180000,0,360000.0
+T0159,2026-02-28,P4,Chargeur,Antananarivo,Revendeur,3,20000,5,57000.0
+T0160,2026-05-30,P5,Montre connectee,Toamasina,Boutique,8,120000,5,912000.0
+T0161,2026-05-05,P4,Chargeur,Toliara,MVola,7,20000,0,140000.0
+T0162,2026-09-18,P2,Casque,Antananarivo,Boutique,7,45000,0,315000.0
+T0163,2026-09-17,P3,Powerbank,Antananarivo,Boutique,5,30000,10,135000.0
+T0164,2026-10-24,P4,Chargeur,Fianarantsoa,Boutique,8,20000,0,160000.0
+T0165,2026-06-20,P5,Montre connectee,Toliara,Boutique,8,120000,0,960000.0
+T0166,2026-04-07,P2,Casque,Toliara,Boutique,4,45000,5,171000.0
+T0167,2026-01-23,P3,Powerbank,Mahajanga,Revendeur,7,30000,5,199500.0
+T0168,2026-03-19,P4,Chargeur,Antananarivo,MVola,6,20000,0,120000.0
+T0169,2026-08-14,P1,Telephone,Toliara,Boutique,1,180000,0,180000.0
+T0170,2026-07-29,P2,Casque,Antananarivo,Boutique,5,45000,0,225000.0
+T0171,2026-07-23,P1,Telephone,Toamasina,Revendeur,7,180000,0,1260000.0
+T0172,2026-09-07,P5,Montre connectee,Antananarivo,Revendeur,2,120000,0,240000.0
+T0173,2026-05-28,P2,Casque,Antananarivo,Boutique,2,45000,0,90000.0
+T0174,2026-08-16,P2,Casque,Toamasina,MVola,1,45000,0,45000.0
+T0175,2026-01-29,P3,Powerbank,Toamasina,Boutique,7,30000,0,210000.0
+T0176,2026-05-06,P5,Montre connectee,Mahajanga,Revendeur,3,120000,0,360000.0
+T0177,2026-03-31,P1,Telephone,Toliara,Boutique,4,180000,5,684000.0
+T0178,2026-10-26,P2,Casque,Fianarantsoa,Boutique,5,45000,5,213750.0
+T0179,2026-05-11,P1,Telephone,Mahajanga,Boutique,3,180000,0,540000.0
+T0180,2026-08-15,P3,Powerbank,Toliara,Boutique,7,30000,0,210000.0
+T0181,2026-08-22,P3,Powerbank,Fianarantsoa,Boutique,8,30000,0,240000.0
+T0182,2026-05-02,P4,Chargeur,Toliara,Boutique,5,20000,0,100000.0
+T0183,2026-01-12,P4,Chargeur,Toamasina,MVola,1,20000,10,18000.0
+T0184,2026-09-12,P3,Powerbank,Fianarantsoa,Revendeur,6,30000,0,180000.0
+T0185,2026-04-08,P5,Montre connectee,Toamasina,Revendeur,3,120000,0,360000.0
+T0186,2026-01-21,P3,Powerbank,Mahajanga,MVola,6,30000,0,180000.0
+T0187,2026-02-16,P3,Powerbank,Toamasina,Revendeur,7,30000,0,210000.0
+T0188,2026-04-13,P2,Casque,Toliara,Boutique,5,45000,0,225000.0
+T0189,2026-05-12,P4,Chargeur,Toamasina,Revendeur,6,20000,0,120000.0
+T0190,2026-08-28,P1,Telephone,Fianarantsoa,MVola,7,180000,10,1134000.0
+T0191,2026-07-07,P1,Telephone,Mahajanga,MVola,5,180000,10,810000.0
+T0192,2026-03-05,P4,Chargeur,Toamasina,Revendeur,5,20000,10,90000.0
+T0193,2026-07-15,P3,Powerbank,Antananarivo,Revendeur,4,30000,5,114000.0
+T0194,2026-01-13,P5,Montre connectee,Toliara,Boutique,4,120000,0,480000.0
+T0195,2026-08-26,P3,Powerbank,Mahajanga,MVola,3,30000,0,90000.0
+T0196,2026-01-20,P3,Powerbank,Mahajanga,MVola,2,30000,0,60000.0
+T0197,2026-10-03,P2,Casque,Mahajanga,Boutique,6,45000,10,243000.0
+T0198,2026-08-03,P5,Montre connectee,Fianarantsoa,Boutique,2,120000,5,228000.0
+T0199,2026-07-28,P3,Powerbank,Antananarivo,Revendeur,6,30000,0,180000.0
+T0200,2026-08-16,P4,Chargeur,Fianarantsoa,Boutique,2,20000,0,40000.0
+T0201,2026-10-06,P3,Powerbank,Antananarivo,Boutique,5,30000,0,150000.0
+T0202,2026-03-04,P4,Chargeur,Antananarivo,Revendeur,4,20000,10,72000.0
+T0203,2026-01-11,P1,Telephone,Toamasina,MVola,3,180000,10,486000.0
+T0204,2026-04-16,P1,Telephone,Toliara,MVola,4,180000,0,720000.0
+T0205,2026-06-18,P2,Casque,Toliara,MVola,5,45000,0,225000.0
+T0206,2026-03-08,P5,Montre connectee,Toamasina,MVola,2,120000,0,240000.0
+T0207,2026-03-09,P1,Telephone,Toamasina,MVola,6,180000,0,1080000.0
+T0208,2026-03-31,P3,Powerbank,Antananarivo,MVola,7,30000,10,189000.0
+T0209,2026-02-28,P1,Telephone,Mahajanga,Boutique,6,180000,10,972000.0
+T0210,2026-02-25,P4,Chargeur,Toliara,MVola,1,20000,10,18000.0
+T0211,2026-06-04,P4,Chargeur,Antananarivo,MVola,8,20000,5,152000.0
+T0212,2026-08-07,P1,Telephone,Mahajanga,Revendeur,8,180000,0,1440000.0
+T0213,2026-02-11,P3,Powerbank,Toliara,MVola,2,30000,0,60000.0
+T0214,2026-05-21,P5,Montre connectee,Toliara,Revendeur,6,120000,5,684000.0
+T0215,2026-09-29,P3,Powerbank,Mahajanga,Revendeur,7,30000,0,210000.0
+T0216,2026-02-28,P5,Montre connectee,Fianarantsoa,Boutique,8,120000,0,960000.0
+T0217,2026-07-31,P3,Powerbank,Mahajanga,Boutique,7,30000,0,210000.0
+T0218,2026-06-10,P4,Chargeur,Toamasina,Revendeur,5,20000,0,100000.0
+T0219,2026-03-20,P4,Chargeur,Antananarivo,MVola,2,20000,0,40000.0
+T0220,2026-08-10,P1,Telephone,Toamasina,MVola,1,180000,10,162000.0
+T0221,2026-10-15,P5,Montre connectee,Toamasina,Revendeur,2,120000,5,228000.0
+T0222,2026-07-01,P4,Chargeur,Antananarivo,Boutique,5,20000,0,100000.0
+T0223,2026-02-23,P5,Montre connectee,Toliara,MVola,3,120000,5,342000.0
+T0224,2026-04-25,P1,Telephone,Toamasina,Revendeur,6,180000,0,1080000.0
+T0225,2026-05-23,P5,Montre connectee,Fianarantsoa,Boutique,1,120000,10,108000.0
+T0226,2026-05-17,P1,Telephone,Fianarantsoa,Boutique,5,180000,0,900000.0
+T0227,2026-06-29,P1,Telephone,Fianarantsoa,MVola,7,180000,0,1260000.0
+T0228,2026-03-14,P1,Telephone,Antananarivo,Revendeur,4,180000,5,684000.0
+T0229,2026-08-03,P4,Chargeur,Toamasina,MVola,6,20000,0,120000.0
+T0230,2026-06-16,P5,Montre connectee,Toliara,MVola,1,120000,0,120000.0
+T0231,2026-03-22,P5,Montre connectee,Antananarivo,Revendeur,2,120000,0,240000.0
+T0232,2026-08-15,P4,Chargeur,Mahajanga,Revendeur,8,20000,5,152000.0
+T0233,2026-05-20,P2,Casque,Toliara,MVola,6,45000,5,256500.0
+T0234,2026-02-26,P3,Powerbank,Toliara,Boutique,5,30000,0,150000.0
+T0235,2026-04-23,P4,Chargeur,Toliara,MVola,1,20000,0,20000.0
+T0236,2026-06-04,P2,Casque,Fianarantsoa,Boutique,5,45000,0,225000.0
+T0237,2026-03-03,P1,Telephone,Mahajanga,Revendeur,7,180000,0,1260000.0
+T0238,2026-03-08,P4,Chargeur,Toliara,Revendeur,4,20000,10,72000.0
+T0239,2026-10-14,P3,Powerbank,Antananarivo,Boutique,1,30000,5,28500.0
+T0240,2026-01-10,P4,Chargeur,Antananarivo,Boutique,7,20000,10,126000.0
+T0241,2026-07-27,P4,Chargeur,Toamasina,MVola,7,20000,0,140000.0
+T0242,2026-06-16,P2,Casque,Toliara,Boutique,6,45000,0,270000.0
+T0243,2026-08-12,P1,Telephone,Fianarantsoa,Boutique,7,180000,10,1134000.0
+T0244,2026-02-10,P4,Chargeur,Toamasina,Revendeur,6,20000,0,120000.0
+T0245,2026-06-20,P2,Casque,Antananarivo,Revendeur,2,45000,10,81000.0
+T0246,2026-09-19,P2,Casque,Toamasina,Boutique,3,45000,0,135000.0
+T0247,2026-02-22,P2,Casque,Toamasina,MVola,3,45000,10,121500.0
+T0248,2026-03-20,P1,Telephone,Fianarantsoa,Revendeur,8,180000,5,1368000.0
+T0249,2026-10-16,P5,Montre connectee,Mahajanga,Revendeur,6,120000,0,720000.0
+T0250,2026-03-19,P4,Chargeur,Antananarivo,Boutique,8,20000,0,160000.0
+T0251,2026-05-21,P5,Montre connectee,Antananarivo,Boutique,2,120000,0,240000.0
+T0252,2026-08-25,P4,Chargeur,Antananarivo,MVola,6,20000,0,120000.0
+T0253,2026-02-09,P1,Telephone,Toliara,Revendeur,7,180000,5,1197000.0
+T0254,2026-10-25,P5,Montre connectee,Antananarivo,Boutique,4,120000,0,480000.0
+T0255,2026-09-01,P5,Montre connectee,Fianarantsoa,MVola,8,120000,0,960000.0
+T0256,2026-06-25,P1,Telephone,Toliara,Revendeur,3,180000,0,540000.0
+T0257,2026-05-07,P4,Chargeur,Mahajanga,Revendeur,3,20000,0,60000.0
+T0258,2026-07-10,P3,Powerbank,Mahajanga,Boutique,6,30000,10,162000.0
+T0259,2026-01-27,P3,Powerbank,Antananarivo,Boutique,2,30000,10,54000.0
+T0260,2026-07-17,P3,Powerbank,Toamasina,Revendeur,3,30000,0,90000.0
+T0261,2026-02-11,P5,Montre connectee,Fianarantsoa,Boutique,5,120000,5,570000.0
+T0262,2026-03-08,P5,Montre connectee,Antananarivo,Boutique,7,120000,0,840000.0
+T0263,2026-03-07,P5,Montre connectee,Antananarivo,Revendeur,7,120000,10,756000.0
+T0264,2026-07-05,P1,Telephone,Toamasina,Boutique,3,180000,0,540000.0
+T0265,2026-06-24,P4,Chargeur,Fianarantsoa,MVola,3,20000,0,60000.0
+T0266,2026-02-09,P3,Powerbank,Antananarivo,Revendeur,1,30000,0,30000.0
+T0267,2026-03-09,P5,Montre connectee,Mahajanga,MVola,3,120000,0,360000.0
+T0268,2026-03-26,P4,Chargeur,Antananarivo,Boutique,6,20000,0,120000.0
+T0269,2026-08-16,P5,Montre connectee,Toamasina,Revendeur,8,120000,0,960000.0
+T0270,2026-10-01,P2,Casque,Toamasina,Boutique,4,45000,0,180000.0
+T0271,2026-10-20,P4,Chargeur,Mahajanga,Boutique,7,20000,10,126000.0
+T0272,2026-09-28,P4,Chargeur,Fianarantsoa,MVola,3,20000,0,60000.0
+T0273,2026-01-27,P4,Chargeur,Toamasina,Revendeur,2,20000,10,36000.0
+T0274,2026-03-05,P3,Powerbank,Antananarivo,MVola,5,30000,5,142500.0
+T0275,2026-09-20,P2,Casque,Mahajanga,MVola,4,45000,5,171000.0
+T0276,2026-06-28,P1,Telephone,Mahajanga,MVola,7,180000,10,1134000.0
+T0277,2026-07-11,P2,Casque,Mahajanga,MVola,6,45000,0,270000.0
+T0278,2026-01-15,P3,Powerbank,Antananarivo,Revendeur,6,30000,0,180000.0
+T0279,2026-03-12,P1,Telephone,Toamasina,Boutique,3,180000,5,513000.0
+T0280,2026-08-18,P5,Montre connectee,Antananarivo,MVola,1,120000,0,120000.0
+T0281,2026-04-21,P2,Casque,Toliara,Revendeur,7,45000,0,315000.0
+T0282,2026-05-28,P2,Casque,Toamasina,MVola,1,45000,0,45000.0
+T0283,2026-08-03,P5,Montre connectee,Mahajanga,MVola,2,120000,5,228000.0
+T0284,2026-10-02,P1,Telephone,Toliara,Revendeur,4,180000,0,720000.0
+T0285,2026-05-30,P4,Chargeur,Antananarivo,Revendeur,6,20000,0,120000.0
+T0286,2026-10-20,P4,Chargeur,Fianarantsoa,Revendeur,2,20000,10,36000.0
+T0287,2026-07-04,P1,Telephone,Toliara,Revendeur,1,180000,5,171000.0
+T0288,2026-08-29,P1,Telephone,Mahajanga,Boutique,5,180000,0,900000.0
+T0289,2026-07-02,P1,Telephone,Toamasina,MVola,2,180000,10,324000.0
+T0290,2026-06-20,P2,Casque,Antananarivo,Boutique,6,45000,0,270000.0
+T0291,2026-08-26,P4,Chargeur,Fianarantsoa,MVola,2,20000,5,38000.0
+T0292,2026-01-19,P3,Powerbank,Fianarantsoa,MVola,4,30000,0,120000.0
+T0293,2026-06-11,P3,Powerbank,Toliara,Boutique,8,30000,0,240000.0
+T0294,2026-01-19,P2,Casque,Toamasina,Boutique,1,45000,0,45000.0
+T0295,2026-05-20,P1,Telephone,Toamasina,Boutique,7,180000,5,1197000.0
+T0296,2026-07-17,P3,Powerbank,Fianarantsoa,Boutique,8,30000,0,240000.0
+T0297,2026-09-23,P3,Powerbank,Antananarivo,Revendeur,7,30000,0,210000.0
+T0298,2026-08-09,P5,Montre connectee,Fianarantsoa,Revendeur,5,120000,0,600000.0
+T0299,2026-02-22,P1,Telephone,Toamasina,Revendeur,5,180000,0,900000.0
+T0300,2026-08-17,P5,Montre connectee,Mahajanga,MVola,8,120000,0,960000.0
